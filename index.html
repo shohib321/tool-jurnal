@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Referensi Website Jurnal & Ide Penelitian Sosial Humaniora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #4361ee;
+      --primary-light: #4895ef;
+      --secondary: #3a0ca3;
+      --accent: #7209b7;
+      --dark: #1a1a2e;
+      --light: #f8f9fa;
+      --gray: #6c757d;
+      --card-bg: #ffffff;
+      --shadow: rgba(0, 0, 0, 0.08);
+      --shadow-hover: rgba(67, 97, 238, 0.15);
+      --gradient: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f0f2f5;
+      background-image: radial-gradient(#4361ee15 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: var(--dark);
+      line-height: 1.6;
+      padding: 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 20px;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: var(--dark);
+      margin-bottom: 15px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--gray);
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .stat-item {
+      background: white;
+      padding: 12px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+    }
+
+    .stat-item i {
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 6px 18px var(--shadow);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(67, 97, 238, 0.1);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px var(--shadow-hover);
+      border-color: rgba(67, 97, 238, 0.2);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: var(--gradient);
+      border-radius: 18px 0 0 18px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      color: var(--secondary);
+      margin-bottom: 10px;
+      font-weight: 600;
+      flex-grow: 1;
+    }
+
+    .card-icon {
+      background: linear-gradient(135deg, var(--primary-light), var(--primary));
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      margin-left: 10px;
+    }
+
+    .card p {
+      color: var(--dark);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .card-footer {
+      margin-top: auto;
+    }
+
+    .card a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      background: var(--gradient);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      width: 100%;
+      text-align: center;
+    }
+
+    .card a:hover {
+      background: linear-gradient(135deg, #3a56d4 0%, #2e0b8c 100%);
+      box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .card a i {
+      font-size: 0.9rem;
+    }
+
+    .category-tag {
+      display: inline-block;
+      background: rgba(67, 97, 238, 0.1);
+      color: var(--primary);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-top: 10px;
+    }
+
+    .ai-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(114, 9, 183, 0.1);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ai-badge i {
+      font-size: 0.7rem;
+    }
+
+    .search-container {
+      max-width: 600px;
+      margin: 0 auto 40px;
+      position: relative;
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 16px 20px 16px 50px;
+      border-radius: 15px;
+      border: 2px solid rgba(67, 97, 238, 0.2);
+      background: white;
+      font-size: 1rem;
+      box-shadow: 0 5px 15px var(--shadow);
+      transition: all 0.3s ease;
+    }
+
+    .search-box:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 5px 20px rgba(67, 97, 238, 0.2);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 30px;
+      color: var(--gray);
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .footer-note {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: #adb5bd;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 1200px) {
+      .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      
+      .subtitle {
+        font-size: 1rem;
+      }
+      
+      .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 20px;
+      }
+      
+      .card {
+        padding: 20px;
+      }
+      
+      .card h3 {
+        font-size: 1.2rem;
+      }
+      
+      .search-box {
+        padding: 14px 20px 14px 45px;
+      }
+      
+      .stats {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 15px;
+      }
+      
+      h1 {
+        font-size: 1.6rem;
+      }
+      
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .card {
+        padding: 18px;
+      }
+      
+      .card h3 {
+        font-size: 1.15rem;
+      }
+      
+      .card-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+      }
+    }
+
+    /* Animation for cards */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      animation: fadeInUp 0.5s ease forwards;
+      opacity: 0;
+    }
+
+    /* Stagger animation for cards */
+    .card:nth-child(1) { animation-delay: 0.1s; }
+    .card:nth-child(2) { animation-delay: 0.15s; }
+    .card:nth-child(3) { animation-delay: 0.2s; }
+    .card:nth-child(4) { animation-delay: 0.25s; }
+    .card:nth-child(5) { animation-delay: 0.3s; }
+    .card:nth-child(6) { animation-delay: 0.35s; }
+    .card:nth-child(7) { animation-delay: 0.4s; }
+    .card:nth-child(8) { animation-delay: 0.45s; }
+    .card:nth-child(9) { animation-delay: 0.5s; }
+    .card:nth-child(10) { animation-delay: 0.55s; }
+    .card:nth-child(11) { animation-delay: 0.6s; }
+    .card:nth-child(12) { animation-delay: 0.65s; }
+    .card:nth-child(13) { animation-delay: 0.7s; }
+    .card:nth-child(14) { animation-delay: 0.75s; }
+    .card:nth-child(15) { animation-delay: 0.8s; }
+    .card:nth-child(16) { animation-delay: 0.85s; }
+    .card:nth-child(17) { animation-delay: 0.9s; }
+    .card:nth-child(18) { animation-delay: 0.95s; }
+    .card:nth-child(19) { animation-delay: 1s; }
+    .card:nth-child(20) { animation-delay: 1.05s; }
+    .card:nth-child(21) { animation-delay: 1.1s; }
+    .card:nth-child(22) { animation-delay: 1.15s; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Referensi Website Jurnal & Ide Penelitian Sosial Humaniora</h1>
+      <p class="subtitle">Kumpulan platform AI dan sumber akademik untuk menemukan literatur, jurnal, dan ide penelitian terkini dalam bidang sosial humaniora</p>
+      
+      <div class="search-container">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" class="search-box" placeholder="Cari platform atau topik penelitian...">
+      </div>
+      
+      <div class="stats">
+        <div class="stat-item">
+          <i class="fas fa-globe"></i>
+          <span>22 Platform Tersedia</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-robot"></i>
+          <span>14 dengan AI Integrasi</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-unlock-alt"></i>
+          <span>18 Akses Terbuka</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="card-container">
+      <!-- Website sebelumnya -->
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Sourcely</h3>
+          <div class="card-icon"><i class="fas fa-search"></i></div>
+        </div>
+        <p>AI search assistant untuk menemukan artikel akademik dan jurnal sesuai topik riset.</p>
+        <div class="category-tag">Search Engine</div>
+        <div class="card-footer">
+          <a href="https://www.sourcely.net" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Elicit</h3>
+          <div class="card-icon"><i class="fas fa-file-alt"></i></div>
+        </div>
+        <p>AI penelitian yang menampilkan ringkasan, pencarian, dan ekstraksi data dari jutaan paper.</p>
+        <div class="category-tag">Research Assistant</div>
+        <div class="card-footer">
+          <a href="https://elicit.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Semantic Scholar</h3>
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+        </div>
+        <p>Mesin pencari literatur akademik dengan AI yang menampilkan hubungan antar artikel.</p>
+        <div class="category-tag">Search Engine</div>
+        <div class="card-footer">
+          <a href="https://www.semanticscholar.org" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Consensus.app</h3>
+          <div class="card-icon"><i class="fas fa-check-circle"></i></div>
+        </div>
+        <p>AI search engine yang merangkum jawaban dari penelitian ilmiah secara cepat.</p>
+        <div class="category-tag">Search Engine</div>
+        <div class="card-footer">
+          <a href="https://consensus.app" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Zendy</h3>
+          <div class="card-icon"><i class="fas fa-book-open"></i></div>
+        </div>
+        <p>Perpustakaan riset dengan bantuan AI yang mempermudah eksplorasi jurnal dan artikel.</p>
+        <div class="category-tag">Digital Library</div>
+        <div class="card-footer">
+          <a href="https://zendy.io" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Research Rabbit</h3>
+          <div class="card-icon"><i class="fas fa-rabbit"></i></div>
+        </div>
+        <p>AI tool untuk menemukan hubungan antar paper, tren penelitian, dan jaringan literatur.</p>
+        <div class="category-tag">Research Assistant</div>
+        <div class="card-footer">
+          <a href="https://www.researchrabbit.ai" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Open Knowledge Maps</h3>
+          <div class="card-icon"><i class="fas fa-map"></i></div>
+        </div>
+        <p>Visualisasi topik dan hubungan antar jurnal untuk eksplorasi literatur.</p>
+        <div class="category-tag">Visualization</div>
+        <div class="card-footer">
+          <a href="https://openknowledgemaps.org" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="card-header">
+          <h3>Google Scholar</h3>
+          <div class="card-icon"><i class="fab fa-google"></i></div>
+        </div>
+        <p>Mesin pencari akademik populer, mencakup ratusan jurnal dan artikel dari berbagai disiplin.</p>
+        <div class="category-tag">Search Engine</div>
+        <div class="card-footer">
+          <a href="https://scholar.google.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="card-header">
+          <h3>Jurn</h3>
+          <div class="card-icon"><i class="fas fa-newspaper"></i></div>
+        </div>
+        <p>Search engine untuk jurnal open access, termasuk humaniora dan ilmu sosial.</p>
+        <div class="category-tag">Search Engine</div>
+        <div class="card-footer">
+          <a href="http://www.jurn.org" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="card-header">
+          <h3>Paperity</h3>
+          <div class="card-icon"><i class="fas fa-book"></i></div>
+        </div>
+        <p>Agregator jurnal open access, mencakup bidang ilmu sosial dan humaniora.</p>
+        <div class="category-tag">Aggregator</div>
+        <div class="card-footer">
+          <a href="https://paperity.org" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="card-header">
+          <h3>ISIDORE</h3>
+          <div class="card-icon"><i class="fas fa-database"></i></div>
+        </div>
+        <p>Basis data digital untuk humaniora dan ilmu sosial, mendukung pencarian literatur.</p>
+        <div class="category-tag">Database</div>
+        <div class="card-footer">
+          <a href="https://www.rechercheisidore.fr" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Perplexity.ai</h3>
+          <div class="card-icon"><i class="fas fa-question-circle"></i></div>
+        </div>
+        <p>AI Q&A yang menyediakan jawaban cepat beserta referensi dari literatur dan web.</p>
+        <div class="category-tag">Q&A Assistant</div>
+        <div class="card-footer">
+          <a href="https://www.perplexity.ai" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>SciSpace (Typeset.io)</h3>
+          <div class="card-icon"><i class="fas fa-flask"></i></div>
+        </div>
+        <p>Platform pencarian artikel dengan fitur literature review dan tanya PDF berbasis AI.</p>
+        <div class="category-tag">Research Assistant</div>
+        <div class="card-footer">
+          <a href="https://typeset.io" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Scite</h3>
+          <div class="card-icon"><i class="fas fa-quote-right"></i></div>
+        </div>
+        <p>Menampilkan bagaimana artikel disitasi (supporting vs contrasting) menggunakan AI.</p>
+        <div class="category-tag">Citation Analysis</div>
+        <div class="card-footer">
+          <a href="https://scite.ai" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Connected Papers</h3>
+          <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+        </div>
+        <p>Visualisasi graf hubungan antar paper untuk eksplorasi topik riset.</p>
+        <div class="category-tag">Visualization</div>
+        <div class="card-footer">
+          <a href="https://www.connectedpapers.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Litmaps</h3>
+          <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
+        </div>
+        <p>Visualisasi & penelusuran literatur yang menunjukkan tren penelitian dan hubungan antar dokumen.</p>
+        <div class="category-tag">Visualization</div>
+        <div class="card-footer">
+          <a href="https://www.litmaps.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <!-- Tambahan website baru -->
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Paperguide AI</h3>
+          <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+        </div>
+        <p>Generator ide penelitian berbasis AI yang menghasilkan topik riset kekinian sesuai bidang sosial humaniora.</p>
+        <div class="category-tag">Idea Generator</div>
+        <div class="card-footer">
+          <a href="https://paperguide.ai/research-topic-generator" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>R Discovery</h3>
+          <div class="card-icon"><i class="fas fa-compass"></i></div>
+        </div>
+        <p>Platform AI untuk menemukan studi akademik terbaru dan ide penelitian inovatif di berbagai bidang.</p>
+        <div class="category-tag">Research Discovery</div>
+        <div class="card-footer">
+          <a href="https://discovery.researcher.life" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>ChatGPT / LLM Tools</h3>
+          <div class="card-icon"><i class="fas fa-comments"></i></div>
+        </div>
+        <p>Gunakan AI seperti ChatGPT atau Gemini untuk brainstorming ide penelitian, rumusan masalah, dan hipotesis.</p>
+        <div class="category-tag">AI Assistant</div>
+        <div class="card-footer">
+          <a href="https://chat.openai.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Open Research Knowledge Graph (ORKG)</h3>
+          <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+        </div>
+        <p>AI knowledge graph yang memetakan pengetahuan ilmiah dan membantu menemukan research gap baru.</p>
+        <div class="category-tag">Knowledge Graph</div>
+        <div class="card-footer">
+          <a href="https://www.orkg.org" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>Sparrho</h3>
+          <div class="card-icon"><i class="fas fa-filter"></i></div>
+        </div>
+        <p>Platform berbasis AI yang mengkurasi riset terkini untuk membantu menemukan ide dan tren penelitian baru.</p>
+        <div class="category-tag">Research Curation</div>
+        <div class="card-footer">
+          <a href="https://www.sparrho.com" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ai-badge"><i class="fas fa-brain"></i> AI Powered</div>
+        <div class="card-header">
+          <h3>BrainText AI</h3>
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+        </div>
+        <p>Alat AI untuk membantu menyusun proposal penelitian lengkap dengan latar belakang dan ide topik.</p>
+        <div class="category-tag">Writing Assistant</div>
+        <div class="card-footer">
+          <a href="https://www.braintext.ai/buat/proposal-penelitian.php" target="_blank"><i class="fas fa-external-link-alt"></i> Kunjungi Website</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Koleksi Referensi Website Jurnal & Ide Penelitian Sosial Humaniora</p>
+      <p class="footer-note">Terakhir diperbarui: Juni 2024 | Semua platform dapat diakses secara gratis atau dengan versi gratis terbatas</p>
+    </footer>
+  </div>
+
+  <script>
+    // Simple search functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const searchBox = document.querySelector('.search-box');
+      const cards = document.querySelectorAll('.card');
+      
+      searchBox.addEventListener('input', function() {
+        const searchTerm = this.value.toLowerCase().trim();
+        
+        cards.forEach(card => {
+          const title = card.querySelector('h3').textContent.toLowerCase();
+          const description = card.querySelector('p').textContent.toLowerCase();
+          const category = card.querySelector('.category-tag')?.textContent.toLowerCase() || '';
+          
+          if (title.includes(searchTerm) || description.includes(searchTerm) || category.includes(searchTerm)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+      
+      // Add click animation to cards
+      cards.forEach(card => {
+        card.addEventListener('click', function(e) {
+          if (!e.target.closest('a')) {
+            this.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+              this.style.transform = '';
+            }, 150);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
